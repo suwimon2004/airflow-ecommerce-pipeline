@@ -1,0 +1,770 @@
+[2026-05-08T04:58:36.609+0000] {processor.py:161} INFO - Started process (PID=205) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:58:36.611+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T04:58:36.615+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.615+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:58:36.664+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.655+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T04:58:36.668+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:58:36.782+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.183 seconds
+[2026-05-08T04:59:07.835+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:07.837+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T04:59:07.839+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:07.839+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:07.872+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:07.862+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T04:59:07.875+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:07.957+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.129 seconds
+[2026-05-08T04:59:38.596+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:38.597+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T04:59:38.600+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:38.600+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:38.632+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:38.624+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T04:59:38.636+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T04:59:38.701+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.111 seconds
+[2026-05-08T05:00:09.376+0000] {processor.py:161} INFO - Started process (PID=286) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:09.377+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:00:09.379+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:09.379+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:09.407+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:09.399+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:00:09.409+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:09.471+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.102 seconds
+[2026-05-08T05:00:39.638+0000] {processor.py:161} INFO - Started process (PID=306) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:39.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:00:39.642+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:39.642+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:39.682+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:39.674+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:00:39.687+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:00:39.777+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.147 seconds
+[2026-05-08T05:01:10.506+0000] {processor.py:161} INFO - Started process (PID=426) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:10.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:01:10.513+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:10.512+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:10.564+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:10.548+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:01:10.569+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:10.683+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.189 seconds
+[2026-05-08T05:01:41.264+0000] {processor.py:161} INFO - Started process (PID=573) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:41.265+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:01:41.267+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:41.266+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:41.292+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:41.285+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:01:41.294+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:01:41.388+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.129 seconds
+[2026-05-08T05:02:11.696+0000] {processor.py:161} INFO - Started process (PID=694) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:11.697+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:02:11.704+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:11.702+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:11.779+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:11.764+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:02:11.783+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:11.951+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.270 seconds
+[2026-05-08T05:02:42.629+0000] {processor.py:161} INFO - Started process (PID=837) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:42.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:02:42.635+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:42.634+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:42.691+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:42.679+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:02:42.694+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:02:42.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.173 seconds
+[2026-05-08T05:03:13.388+0000] {processor.py:161} INFO - Started process (PID=977) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:13.393+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:03:13.400+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:13.398+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:13.657+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:13.566+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:03:13.681+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:14.070+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.696 seconds
+[2026-05-08T05:03:44.933+0000] {processor.py:161} INFO - Started process (PID=1126) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:44.936+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:03:44.939+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:44.939+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:45.041+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:45.008+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:03:45.047+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:03:45.244+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.323 seconds
+[2026-05-08T05:04:15.928+0000] {processor.py:161} INFO - Started process (PID=1265) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:15.930+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:04:15.934+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:15.933+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:15.981+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:15.970+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:04:15.985+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:16.113+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.193 seconds
+[2026-05-08T05:04:46.245+0000] {processor.py:161} INFO - Started process (PID=1396) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:46.246+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:04:46.248+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:46.248+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:46.280+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:46.271+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:04:46.286+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:04:46.362+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.126 seconds
+[2026-05-08T05:05:17.187+0000] {processor.py:161} INFO - Started process (PID=1561) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:17.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:05:17.195+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:17.194+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:17.296+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:17.268+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:05:17.303+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:17.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.310 seconds
+[2026-05-08T05:05:47.930+0000] {processor.py:161} INFO - Started process (PID=1714) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:47.934+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:05:47.939+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:47.939+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:48.025+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:48.002+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:05:48.040+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:05:48.236+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.320 seconds
+[2026-05-08T05:06:18.426+0000] {processor.py:161} INFO - Started process (PID=1847) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:18.427+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:06:18.429+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:18.428+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:18.462+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:18.454+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:06:18.465+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:18.581+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.159 seconds
+[2026-05-08T05:06:50.414+0000] {processor.py:161} INFO - Started process (PID=2026) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:50.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:06:50.421+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:50.420+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:50.559+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:50.529+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:06:50.569+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:06:50.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.395 seconds
+[2026-05-08T05:07:21.647+0000] {processor.py:161} INFO - Started process (PID=2171) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:21.650+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:07:21.654+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:21.653+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:21.770+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:21.747+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:07:21.784+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:22.006+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.371 seconds
+[2026-05-08T05:07:52.170+0000] {processor.py:161} INFO - Started process (PID=2293) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:52.171+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:07:52.174+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:52.174+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:52.224+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:52.210+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:07:52.229+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:07:52.282+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.119 seconds
+[2026-05-08T05:08:23.570+0000] {processor.py:161} INFO - Started process (PID=2492) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:23.573+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:08:23.577+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:23.576+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:23.655+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:23.633+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:08:23.667+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:23.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.327 seconds
+[2026-05-08T05:08:54.142+0000] {processor.py:161} INFO - Started process (PID=2671) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:54.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:08:54.146+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:54.145+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:54.201+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:54.188+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:08:54.205+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:08:54.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.171 seconds
+[2026-05-08T05:09:24.658+0000] {processor.py:161} INFO - Started process (PID=2812) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:24.659+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:09:24.662+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:24.661+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:24.721+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:24.702+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:09:24.726+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:24.779+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.133 seconds
+[2026-05-08T05:09:55.264+0000] {processor.py:161} INFO - Started process (PID=2955) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:55.266+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:09:55.268+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:55.268+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:55.301+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:55.293+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:09:55.304+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:09:55.513+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.258 seconds
+[2026-05-08T05:10:25.678+0000] {processor.py:161} INFO - Started process (PID=3128) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:25.679+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:10:25.683+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:25.683+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:25.720+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:25.711+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:10:25.724+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:25.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.104 seconds
+[2026-05-08T05:10:56.487+0000] {processor.py:161} INFO - Started process (PID=3287) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:56.489+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:10:56.492+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:56.491+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:56.540+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:56.531+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:10:56.544+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:10:56.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.163 seconds
+[2026-05-08T05:11:27.866+0000] {processor.py:161} INFO - Started process (PID=3446) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:27.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:11:27.871+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:27.870+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:27.922+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:27.912+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:11:27.928+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:28.034+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.175 seconds
+[2026-05-08T05:11:58.662+0000] {processor.py:161} INFO - Started process (PID=3611) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:58.663+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:11:58.667+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:58.666+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:58.709+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:58.702+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:11:58.714+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:11:58.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.125 seconds
+[2026-05-08T05:12:29.629+0000] {processor.py:161} INFO - Started process (PID=3764) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:12:29.631+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:12:29.637+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:29.635+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:12:29.705+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:29.692+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:12:29.710+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:12:29.797+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.178 seconds
+[2026-05-08T05:13:00.286+0000] {processor.py:161} INFO - Started process (PID=3907) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:13:00.287+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T05:13:00.290+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:13:00.289+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:13:00.316+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:13:00.306+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T05:13:00.318+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T05:13:00.380+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.101 seconds
+[2026-05-08T06:05:15.392+0000] {processor.py:161} INFO - Started process (PID=4088) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:05:15.396+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T06:05:15.401+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:05:15.400+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:05:15.497+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:05:15.479+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T06:05:15.504+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:05:15.641+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.256 seconds
+[2026-05-08T06:58:56.811+0000] {processor.py:161} INFO - Started process (PID=4189) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:58:56.823+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T06:58:56.827+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:58:56.826+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:58:57.031+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:58:57.008+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T06:58:57.038+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:58:57.212+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.409 seconds
+[2026-05-08T06:59:28.093+0000] {processor.py:161} INFO - Started process (PID=4360) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:28.096+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T06:59:28.099+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:28.098+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:28.146+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:28.137+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T06:59:28.151+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:28.241+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.156 seconds
+[2026-05-08T06:59:59.500+0000] {processor.py:161} INFO - Started process (PID=4542) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:59.502+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T06:59:59.508+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:59.507+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:59.572+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:59.557+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T06:59:59.577+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T06:59:59.705+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.213 seconds
+[2026-05-08T07:00:30.469+0000] {processor.py:161} INFO - Started process (PID=4676) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:00:30.471+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:00:30.476+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:00:30.475+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:00:30.514+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:00:30.504+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:00:30.522+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:00:30.637+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.177 seconds
+[2026-05-08T07:01:01.286+0000] {processor.py:161} INFO - Started process (PID=4830) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:01.287+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:01:01.290+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:01.289+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:01.324+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:01.317+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:01:01.326+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:01.398+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.122 seconds
+[2026-05-08T07:01:31.845+0000] {processor.py:161} INFO - Started process (PID=4991) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:31.848+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:01:31.853+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:31.852+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:31.909+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:31.896+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:01:31.913+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:01:32.060+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.228 seconds
+[2026-05-08T07:02:02.271+0000] {processor.py:161} INFO - Started process (PID=5123) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:02.273+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:02:02.277+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:02.276+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:02.340+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:02.325+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:02:02.346+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:02.470+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.217 seconds
+[2026-05-08T07:02:32.706+0000] {processor.py:161} INFO - Started process (PID=5299) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:32.710+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:02:32.714+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:32.714+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:32.849+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:32.820+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:02:32.859+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:02:33.081+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.387 seconds
+[2026-05-08T07:03:03.414+0000] {processor.py:161} INFO - Started process (PID=5419) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:03.416+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:03:03.422+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:03.421+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:03.505+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:03.480+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:03:03.514+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:03.698+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.301 seconds
+[2026-05-08T07:03:33.922+0000] {processor.py:161} INFO - Started process (PID=5567) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:33.970+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:03:34.010+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:34.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:34.272+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:34.248+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:03:34.279+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:03:34.490+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.575 seconds
+[2026-05-08T07:04:04.662+0000] {processor.py:161} INFO - Started process (PID=5691) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:04.665+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:04:04.670+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:04.670+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:04.758+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:04.746+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:04:04.764+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:04.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.272 seconds
+[2026-05-08T07:04:35.291+0000] {processor.py:161} INFO - Started process (PID=5803) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:35.295+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:04:35.300+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:35.300+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:35.378+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:35.353+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:04:35.389+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:04:35.571+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.292 seconds
+[2026-05-08T07:05:05.871+0000] {processor.py:161} INFO - Started process (PID=5929) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:05.874+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:05:05.878+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:05.877+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:05.945+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:05.931+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:05:05.958+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:06.072+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.212 seconds
+[2026-05-08T07:05:36.976+0000] {processor.py:161} INFO - Started process (PID=6076) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:36.980+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:05:36.986+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:36.986+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:37.207+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:37.145+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:05:37.249+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:05:37.509+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.543 seconds
+[2026-05-08T07:06:08.524+0000] {processor.py:161} INFO - Started process (PID=6223) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:08.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:06:08.530+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:08.529+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:08.586+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:08.576+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:06:08.590+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:08.738+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.224 seconds
+[2026-05-08T07:06:38.967+0000] {processor.py:161} INFO - Started process (PID=6367) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:38.969+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:06:38.973+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:38.973+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:39.037+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:39.024+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:06:39.043+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:06:39.203+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.246 seconds
+[2026-05-08T07:07:09.977+0000] {processor.py:161} INFO - Started process (PID=6531) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:09.979+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:07:09.984+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:09.983+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:10.052+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:10.032+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:07:10.062+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:10.180+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.211 seconds
+[2026-05-08T07:07:40.440+0000] {processor.py:161} INFO - Started process (PID=6678) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:40.442+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:07:40.445+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:40.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:40.476+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:40.467+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:07:40.479+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:07:40.553+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.126 seconds
+[2026-05-08T07:08:11.357+0000] {processor.py:161} INFO - Started process (PID=6834) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:11.359+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:08:11.364+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:11.363+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:11.445+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:11.432+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:08:11.449+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:11.589+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.239 seconds
+[2026-05-08T07:08:41.913+0000] {processor.py:161} INFO - Started process (PID=6966) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:41.916+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:08:41.919+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:41.918+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:41.982+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:41.971+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:08:41.985+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:08:42.121+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.216 seconds
+[2026-05-08T07:09:12.335+0000] {processor.py:161} INFO - Started process (PID=7091) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:12.338+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:09:12.345+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:12.345+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:12.417+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:12.400+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:09:12.427+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:12.619+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.301 seconds
+[2026-05-08T07:09:43.197+0000] {processor.py:161} INFO - Started process (PID=7237) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:43.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:09:43.205+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:43.204+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:43.337+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:43.306+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:09:43.345+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:09:43.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.372 seconds
+[2026-05-08T07:10:13.922+0000] {processor.py:161} INFO - Started process (PID=7377) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:13.926+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:10:13.935+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:13.934+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:14.132+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:14.102+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:10:14.146+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:14.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.848 seconds
+[2026-05-08T07:10:45.135+0000] {processor.py:161} INFO - Started process (PID=7531) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:45.141+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:10:45.149+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:45.149+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:45.259+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:45.239+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:10:45.267+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:10:45.489+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.366 seconds
+[2026-05-08T07:11:16.139+0000] {processor.py:161} INFO - Started process (PID=7706) to work on /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:11:16.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/my_ml_dag.py for tasks to queue
+[2026-05-08T07:11:16.147+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:16.146+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:11:16.277+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:16.256+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/dags/my_ml_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/dags/my_ml_dag.py", line 1, in <module>
+    from airflow.sdk import dag, task
+ModuleNotFoundError: No module named 'airflow.sdk'
+[2026-05-08T07:11:16.281+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/dags/my_ml_dag.py
+[2026-05-08T07:11:16.455+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/my_ml_dag.py took 0.326 seconds

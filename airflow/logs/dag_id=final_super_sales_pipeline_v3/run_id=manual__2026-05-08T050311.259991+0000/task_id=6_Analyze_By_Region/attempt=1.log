@@ -1,0 +1,25 @@
+[2026-05-08T05:03:23.560+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-05-08T05:03:23.885+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: final_super_sales_pipeline_v3.6_Analyze_By_Region manual__2026-05-08T05:03:11.259991+00:00 [queued]>
+[2026-05-08T05:03:23.920+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: final_super_sales_pipeline_v3.6_Analyze_By_Region manual__2026-05-08T05:03:11.259991+00:00 [queued]>
+[2026-05-08T05:03:23.924+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-05-08T05:03:24.011+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): 6_Analyze_By_Region> on 2026-05-08 05:03:11.259991+00:00
+[2026-05-08T05:03:24.034+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=1017) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-08T05:03:24.037+0000] {standard_task_runner.py:63} INFO - Started process 1036 to run task
+[2026-05-08T05:03:24.034+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'final_super_sales_pipeline_v3', '6_Analyze_By_Region', 'manual__2026-05-08T05:03:11.259991+00:00', '--job-id', '288', '--raw', '--subdir', 'DAGS_FOLDER/dags/homework.py', '--cfg-path', '/tmp/tmp7carwtg2']
+[2026-05-08T05:03:24.041+0000] {standard_task_runner.py:91} INFO - Job 288: Subtask 6_Analyze_By_Region
+[2026-05-08T05:03:24.732+0000] {task_command.py:426} INFO - Running <TaskInstance: final_super_sales_pipeline_v3.6_Analyze_By_Region manual__2026-05-08T05:03:11.259991+00:00 [running]> on host ccbad777ad93
+[2026-05-08T05:03:25.851+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student_nu' AIRFLOW_CTX_DAG_ID='final_super_sales_pipeline_v3' AIRFLOW_CTX_TASK_ID='6_Analyze_By_Region' AIRFLOW_CTX_EXECUTION_DATE='2026-05-08T05:03:11.259991+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-08T05:03:11.259991+00:00'
+[2026-05-08T05:03:25.854+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-05-08T05:03:25.945+0000] {logging_mixin.py:188} INFO - 🌍 ยอดขายแยกตามภูมิภาค:
+[2026-05-08T05:03:25.949+0000] {logging_mixin.py:188} INFO - Region
+East     1.358116e+08
+North    1.435782e+08
+South    1.232302e+08
+West     1.310460e+08
+Name: Sales, dtype: float64
+[2026-05-08T05:03:25.952+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-05-08T05:03:25.954+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-05-08T05:03:26.076+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=final_super_sales_pipeline_v3, task_id=6_Analyze_By_Region, run_id=manual__2026-05-08T05:03:11.259991+00:00, execution_date=20260508T050311, start_date=20260508T050323, end_date=20260508T050326
+[2026-05-08T05:03:26.143+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-05-08T05:03:26.356+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-08T05:03:26.363+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

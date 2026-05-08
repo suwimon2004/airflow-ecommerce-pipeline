@@ -1,0 +1,38 @@
+[2026-05-08T07:08:13.262+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-05-08T07:08:13.480+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-10T05:00:00+00:00 [queued]>
+[2026-05-08T07:08:13.496+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-10T05:00:00+00:00 [queued]>
+[2026-05-08T07:08:13.497+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-05-08T07:08:13.543+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_weather_data_insertion> on 2026-01-10 05:00:00+00:00
+[2026-05-08T07:08:13.555+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=6849) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-08T07:08:13.554+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'weather-api-orchestration', 'run_weather_data_insertion', 'scheduled__2026-01-10T05:00:00+00:00', '--job-id', '2673', '--raw', '--subdir', 'DAGS_FOLDER/dags/my_1st_dag.py', '--cfg-path', '/tmp/tmpya4cz1c4']
+[2026-05-08T07:08:13.563+0000] {standard_task_runner.py:63} INFO - Started process 6861 to run task
+[2026-05-08T07:08:13.570+0000] {standard_task_runner.py:91} INFO - Job 2673: Subtask run_weather_data_insertion
+[2026-05-08T07:08:14.290+0000] {task_command.py:426} INFO - Running <TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-10T05:00:00+00:00 [running]> on host ccbad777ad93
+[2026-05-08T07:08:15.727+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='weather-api-orchestration' AIRFLOW_CTX_TASK_ID='run_weather_data_insertion' AIRFLOW_CTX_EXECUTION_DATE='2026-01-10T05:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-10T05:00:00+00:00'
+[2026-05-08T07:08:15.731+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-05-08T07:08:15.769+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-05-08T07:08:15.771+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/dags/my_1st_dag.py", line 9, in main_callable
+    from insert_record import main
+ModuleNotFoundError: No module named 'insert_record'
+[2026-05-08T07:08:15.921+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=weather-api-orchestration, task_id=run_weather_data_insertion, run_id=scheduled__2026-01-10T05:00:00+00:00, execution_date=20260110T050000, start_date=20260508T070813, end_date=20260508T070815
+[2026-05-08T07:08:15.996+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 2673 for task run_weather_data_insertion (No module named 'insert_record'; 6861)
+[2026-05-08T07:08:16.043+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-05-08T07:08:16.195+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-08T07:08:16.231+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

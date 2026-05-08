@@ -1,0 +1,484 @@
+[2026-05-08T04:58:34.313+0000] {processor.py:161} INFO - Started process (PID=194) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:58:34.315+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T04:58:34.320+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:34.320+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:58:35.426+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:58:36.059+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.058+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:final_super_sales_pipeline_v3
+[2026-05-08T04:58:36.088+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.088+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:final_super_sales_pipeline_v3
+[2026-05-08T04:58:36.106+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.105+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:final_super_sales_pipeline_v3
+[2026-05-08T04:58:36.109+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.108+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T04:58:36.148+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.148+0000] {dag.py:3118} INFO - Creating ORM DAG for final_super_sales_pipeline_v3
+[2026-05-08T04:58:36.150+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.150+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T04:58:36.492+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.489+0000] {dagbag.py:654} ERROR - Failed to write serialized DAG: /opt/airflow/dags/dags/homework.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 642, in _serialize_dag_capturing_errors
+    dag_was_updated = SerializedDagModel.write_dag(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 76, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/serialized_dag.py", line 158, in write_dag
+    if session.scalar(
+       ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1747, in scalar
+    return self.execute(
+           ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1716, in execute
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1555, in _connection_for_bind
+    return self._transaction._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 724, in _connection_for_bind
+    self._assert_active()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 604, in _assert_active
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "dag_pkey"
+DETAIL:  Key (dag_id)=(final_super_sales_pipeline_v3) already exists.
+
+[SQL: INSERT INTO dag (dag_id, root_dag_id, is_paused, is_subdag, is_active, last_parsed_time, last_pickled, last_expired, scheduler_lock, pickle_id, fileloc, processor_subdir, owners, dag_display_name, description, default_view, schedule_interval, timetable_description, dataset_expression, max_active_tasks, max_active_runs, max_consecutive_failed_dag_runs, has_task_concurrency_limits, has_import_errors, next_dagrun, next_dagrun_data_interval_start, next_dagrun_data_interval_end, next_dagrun_create_after) VALUES (%(dag_id)s, %(root_dag_id)s, %(is_paused)s, %(is_subdag)s, %(is_active)s, %(last_parsed_time)s, %(last_pickled)s, %(last_expired)s, %(scheduler_lock)s, %(pickle_id)s, %(fileloc)s, %(processor_subdir)s, %(owners)s, %(dag_display_name)s, %(description)s, %(default_view)s, %(schedule_interval)s, %(timetable_description)s, %(dataset_expression)s, %(max_active_tasks)s, %(max_active_runs)s, %(max_consecutive_failed_dag_runs)s, %(has_task_concurrency_limits)s, %(has_import_errors)s, %(next_dagrun)s, %(next_dagrun_data_interval_start)s, %(next_dagrun_data_interval_end)s, %(next_dagrun_create_after)s)]
+[parameters: {'dag_id': 'final_super_sales_pipeline_v3', 'root_dag_id': None, 'is_paused': True, 'is_subdag': False, 'is_active': True, 'last_parsed_time': datetime.datetime(2026, 5, 8, 4, 58, 36, 149768, tzinfo=Timezone('UTC')), 'last_pickled': None, 'last_expired': None, 'scheduler_lock': None, 'pickle_id': None, 'fileloc': '/opt/airflow/dags/dags/homework.py', 'processor_subdir': '/opt/airflow/dags', 'owners': 'student_nu', 'dag_display_name': None, 'description': 'การบ้าน Pipeline ยอดขาย 10 โหนด แบบมี Logic จริงและส่งออกไฟล์', 'default_view': 'grid', 'schedule_interval': 'null', 'timetable_description': 'Never, external triggers only', 'dataset_expression': 'null', 'max_active_tasks': 16, 'max_active_runs': 16, 'max_consecutive_failed_dag_runs': 0, 'has_task_concurrency_limits': False, 'has_import_errors': False, 'next_dagrun': None, 'next_dagrun_data_interval_start': None, 'next_dagrun_data_interval_end': None, 'next_dagrun_create_after': None}]
+(Background on this error at: https://sqlalche.me/e/14/gkpj) (Background on this error at: https://sqlalche.me/e/14/7s2a)
+[2026-05-08T04:58:36.494+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:58:36.494+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T04:58:36.495+0000] {processor.py:186} ERROR - Got an exception! Propagating...
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/processor.py", line 182, in _run_file_processor
+    _handle_dag_file_processing()
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/processor.py", line 163, in _handle_dag_file_processing
+    result: tuple[int, int] = dag_file_processor.process_file(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/processor.py", line 859, in process_file
+    serialize_errors = DagFileProcessor.save_dag_to_db(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/api_internal/internal_api_call.py", line 115, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/dag_processing/processor.py", line 895, in save_dag_to_db
+    import_errors = DagBag._sync_to_db(dags=dags, processor_subdir=dag_directory, session=session)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 76, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 664, in _sync_to_db
+    for attempt in run_with_db_retries(logger=log):
+  File "/home/airflow/.local/lib/python3.12/site-packages/tenacity/__init__.py", line 347, in __iter__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/tenacity/__init__.py", line 314, in iter
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 680, in _sync_to_db
+    DAG.bulk_write_to_db(dags.values(), processor_subdir=processor_subdir, session=session)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 76, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dag.py", line 3108, in bulk_write_to_db
+    orm_dags: list[DagModel] = session.scalars(query).unique().all()
+                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1778, in scalars
+    return self.execute(
+           ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1716, in execute
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1555, in _connection_for_bind
+    return self._transaction._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 724, in _connection_for_bind
+    self._assert_active()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 604, in _assert_active
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "dag_pkey"
+DETAIL:  Key (dag_id)=(final_super_sales_pipeline_v3) already exists.
+
+[SQL: INSERT INTO dag (dag_id, root_dag_id, is_paused, is_subdag, is_active, last_parsed_time, last_pickled, last_expired, scheduler_lock, pickle_id, fileloc, processor_subdir, owners, dag_display_name, description, default_view, schedule_interval, timetable_description, dataset_expression, max_active_tasks, max_active_runs, max_consecutive_failed_dag_runs, has_task_concurrency_limits, has_import_errors, next_dagrun, next_dagrun_data_interval_start, next_dagrun_data_interval_end, next_dagrun_create_after) VALUES (%(dag_id)s, %(root_dag_id)s, %(is_paused)s, %(is_subdag)s, %(is_active)s, %(last_parsed_time)s, %(last_pickled)s, %(last_expired)s, %(scheduler_lock)s, %(pickle_id)s, %(fileloc)s, %(processor_subdir)s, %(owners)s, %(dag_display_name)s, %(description)s, %(default_view)s, %(schedule_interval)s, %(timetable_description)s, %(dataset_expression)s, %(max_active_tasks)s, %(max_active_runs)s, %(max_consecutive_failed_dag_runs)s, %(has_task_concurrency_limits)s, %(has_import_errors)s, %(next_dagrun)s, %(next_dagrun_data_interval_start)s, %(next_dagrun_data_interval_end)s, %(next_dagrun_create_after)s)]
+[parameters: {'dag_id': 'final_super_sales_pipeline_v3', 'root_dag_id': None, 'is_paused': True, 'is_subdag': False, 'is_active': True, 'last_parsed_time': datetime.datetime(2026, 5, 8, 4, 58, 36, 149768, tzinfo=Timezone('UTC')), 'last_pickled': None, 'last_expired': None, 'scheduler_lock': None, 'pickle_id': None, 'fileloc': '/opt/airflow/dags/dags/homework.py', 'processor_subdir': '/opt/airflow/dags', 'owners': 'student_nu', 'dag_display_name': None, 'description': 'การบ้าน Pipeline ยอดขาย 10 โหนด แบบมี Logic จริงและส่งออกไฟล์', 'default_view': 'grid', 'schedule_interval': 'null', 'timetable_description': 'Never, external triggers only', 'dataset_expression': 'null', 'max_active_tasks': 16, 'max_active_runs': 16, 'max_consecutive_failed_dag_runs': 0, 'has_task_concurrency_limits': False, 'has_import_errors': False, 'next_dagrun': None, 'next_dagrun_data_interval_start': None, 'next_dagrun_data_interval_end': None, 'next_dagrun_create_after': None}]
+(Background on this error at: https://sqlalche.me/e/14/gkpj) (Background on this error at: https://sqlalche.me/e/14/7s2a)
+[2026-05-08T04:59:06.801+0000] {processor.py:161} INFO - Started process (PID=220) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:06.802+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T04:59:06.807+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:06.807+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:07.182+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:07.302+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:07.302+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T04:59:07.328+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:07.327+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T04:59:07.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.621 seconds
+[2026-05-08T04:59:37.608+0000] {processor.py:161} INFO - Started process (PID=244) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:37.609+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T04:59:37.611+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:37.611+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:37.923+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T04:59:38.234+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:38.232+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T04:59:38.260+0000] {logging_mixin.py:188} INFO - [2026-05-08T04:59:38.260+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T04:59:38.308+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.709 seconds
+[2026-05-08T05:00:08.466+0000] {processor.py:161} INFO - Started process (PID=271) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:08.468+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:00:08.469+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:08.469+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:08.853+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:09.062+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:09.061+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:00:09.099+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:09.099+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:00:09.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.846 seconds
+[2026-05-08T05:00:39.609+0000] {processor.py:161} INFO - Started process (PID=302) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:39.611+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:00:39.613+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:39.613+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:40.048+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:00:40.576+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:40.575+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:00:40.605+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:00:40.605+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:00:40.664+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.063 seconds
+[2026-05-08T05:01:10.785+0000] {processor.py:161} INFO - Started process (PID=431) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:10.786+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:01:10.789+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:10.789+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:11.241+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:11.375+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:11.375+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:01:11.412+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:11.412+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:01:11.492+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.720 seconds
+[2026-05-08T05:01:42.518+0000] {processor.py:161} INFO - Started process (PID=595) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:42.520+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:01:42.524+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:42.523+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:43.199+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:01:44.139+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:44.138+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:01:44.330+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:01:44.329+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:01:44.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.987 seconds
+[2026-05-08T05:02:15.303+0000] {processor.py:161} INFO - Started process (PID=723) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:15.308+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:02:15.314+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:15.313+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:16.448+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:17.375+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:17.374+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:02:17.428+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:17.427+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:02:17.559+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 2.270 seconds
+[2026-05-08T05:02:48.191+0000] {processor.py:161} INFO - Started process (PID=875) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:48.194+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:02:48.198+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:48.198+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:48.924+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:02:49.511+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:49.510+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:02:49.540+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:02:49.539+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:02:49.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.418 seconds
+[2026-05-08T05:03:20.472+0000] {processor.py:161} INFO - Started process (PID=1007) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:20.475+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:03:20.478+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:20.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:21.011+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:21.116+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:21.115+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:03:21.163+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:21.163+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:03:21.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.798 seconds
+[2026-05-08T05:03:51.501+0000] {processor.py:161} INFO - Started process (PID=1160) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:51.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:03:51.509+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:51.508+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:52.208+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:03:52.963+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:52.960+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:03:53.027+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:03:53.027+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:03:53.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.648 seconds
+[2026-05-08T05:04:23.846+0000] {processor.py:161} INFO - Started process (PID=1315) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:23.850+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:04:23.858+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:23.857+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:25.119+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:25.362+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:25.361+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:04:25.418+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:25.417+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:04:25.525+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.695 seconds
+[2026-05-08T05:04:55.744+0000] {processor.py:161} INFO - Started process (PID=1439) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:55.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:04:55.751+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:55.750+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:56.040+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:04:56.291+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:56.291+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:04:56.309+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:04:56.308+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:04:56.385+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.656 seconds
+[2026-05-08T05:05:27.069+0000] {processor.py:161} INFO - Started process (PID=1608) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:27.073+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:05:27.077+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:27.077+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:27.766+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:28.171+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:27.938+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:05:28.218+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:28.218+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:05:28.298+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.241 seconds
+[2026-05-08T05:05:58.593+0000] {processor.py:161} INFO - Started process (PID=1765) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:58.595+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:05:58.600+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:58.599+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:59.497+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:05:59.907+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:59.906+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:05:59.968+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:05:59.966+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:06:00.096+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.512 seconds
+[2026-05-08T05:06:31.094+0000] {processor.py:161} INFO - Started process (PID=1923) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:06:31.097+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:06:31.100+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:31.099+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:06:31.763+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:06:31.818+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:31.818+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:06:31.831+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:06:31.831+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:06:31.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.809 seconds
+[2026-05-08T05:07:02.334+0000] {processor.py:161} INFO - Started process (PID=2070) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:02.340+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:07:02.345+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:02.344+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:03.148+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:03.279+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:03.279+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:07:03.291+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:03.291+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:07:03.346+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.022 seconds
+[2026-05-08T05:07:33.580+0000] {processor.py:161} INFO - Started process (PID=2219) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:33.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:07:33.585+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:33.584+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:33.934+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:07:34.136+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:34.135+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:07:34.153+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:07:34.153+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:07:34.218+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.648 seconds
+[2026-05-08T05:08:04.483+0000] {processor.py:161} INFO - Started process (PID=2383) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:04.486+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:08:04.492+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:04.491+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:05.250+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:05.404+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:05.403+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:08:05.452+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:05.452+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:08:05.527+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.054 seconds
+[2026-05-08T05:08:35.948+0000] {processor.py:161} INFO - Started process (PID=2561) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:35.951+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:08:35.955+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:35.954+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:36.706+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:08:36.974+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:36.974+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:08:37.001+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:08:37.001+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:08:37.038+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.101 seconds
+[2026-05-08T05:09:07.239+0000] {processor.py:161} INFO - Started process (PID=2723) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:07.241+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:09:07.243+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:07.243+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:07.747+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:07.835+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:07.835+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:09:07.861+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:07.860+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:09:07.921+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.688 seconds
+[2026-05-08T05:09:38.137+0000] {processor.py:161} INFO - Started process (PID=2881) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:38.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:09:38.142+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:38.141+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:38.574+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:09:38.702+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:38.702+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:09:38.714+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:09:38.713+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:09:38.761+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.637 seconds
+[2026-05-08T05:10:09.055+0000] {processor.py:161} INFO - Started process (PID=3045) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:09.057+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:10:09.061+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:09.060+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:09.805+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:09.912+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:09.912+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:10:09.955+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:09.954+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:10:10.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.991 seconds
+[2026-05-08T05:10:41.071+0000] {processor.py:161} INFO - Started process (PID=3199) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:41.075+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:10:41.080+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:41.079+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:41.488+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:10:41.665+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:41.665+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:10:41.688+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:10:41.688+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:10:41.765+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.712 seconds
+[2026-05-08T05:11:12.092+0000] {processor.py:161} INFO - Started process (PID=3371) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:12.094+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:11:12.098+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:12.097+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:12.817+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:12.952+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:12.951+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:11:12.976+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:12.975+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:11:13.051+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.969 seconds
+[2026-05-08T05:11:43.227+0000] {processor.py:161} INFO - Started process (PID=3528) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:43.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:11:43.232+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:43.232+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:43.784+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:11:43.951+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:43.950+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:11:43.966+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:11:43.966+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:11:44.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.799 seconds
+[2026-05-08T05:12:14.498+0000] {processor.py:161} INFO - Started process (PID=3678) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:14.500+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:12:14.504+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:14.503+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:15.460+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:15.621+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:15.620+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:12:15.665+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:15.664+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:12:15.783+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.294 seconds
+[2026-05-08T05:12:46.054+0000] {processor.py:161} INFO - Started process (PID=3832) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:46.055+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:12:46.057+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:46.057+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:46.428+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:12:46.553+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:46.552+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:12:46.592+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:12:46.592+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:12:46.634+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.585 seconds
+[2026-05-08T05:13:16.956+0000] {processor.py:161} INFO - Started process (PID=4003) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:13:16.960+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T05:13:16.966+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:13:16.965+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:13:17.606+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T05:13:17.680+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:13:17.679+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T05:13:17.714+0000] {logging_mixin.py:188} INFO - [2026-05-08T05:13:17.714+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T05:13:17.754+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.806 seconds
+[2026-05-08T06:05:14.176+0000] {processor.py:161} INFO - Started process (PID=4071) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:05:14.193+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T06:05:14.201+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:05:14.200+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:05:14.900+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:05:15.170+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:05:15.170+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T06:05:15.195+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:05:15.195+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T06:05:15.283+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.114 seconds
+[2026-05-08T06:58:55.688+0000] {processor.py:161} INFO - Started process (PID=4165) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:58:55.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T06:58:55.695+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:58:55.695+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:58:56.462+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:58:56.560+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:58:56.559+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T06:58:56.589+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:58:56.588+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T06:58:56.691+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.013 seconds
+[2026-05-08T06:59:26.903+0000] {processor.py:161} INFO - Started process (PID=4341) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:26.904+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T06:59:26.911+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:26.910+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:27.685+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:27.893+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:27.893+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T06:59:27.916+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:27.915+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T06:59:27.995+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.106 seconds
+[2026-05-08T06:59:58.921+0000] {processor.py:161} INFO - Started process (PID=4528) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:58.923+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T06:59:58.927+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:58.926+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:59.679+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T06:59:59.771+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:59.770+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T06:59:59.802+0000] {logging_mixin.py:188} INFO - [2026-05-08T06:59:59.802+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T06:59:59.858+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.946 seconds
+[2026-05-08T07:00:30.131+0000] {processor.py:161} INFO - Started process (PID=4667) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:00:30.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:00:30.140+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:00:30.139+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:00:30.836+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:00:31.041+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:00:31.040+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:00:31.066+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:00:31.066+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:00:31.111+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.997 seconds
+[2026-05-08T07:01:01.473+0000] {processor.py:161} INFO - Started process (PID=4837) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:01.475+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:01:01.482+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:01.481+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:02.405+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:02.481+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:02.480+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:01:02.504+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:02.504+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:01:02.552+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.088 seconds
+[2026-05-08T07:01:33.188+0000] {processor.py:161} INFO - Started process (PID=5004) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:33.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:01:33.192+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:33.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:33.732+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:01:34.031+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:34.030+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:01:34.062+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:01:34.062+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:01:34.127+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.947 seconds
+[2026-05-08T07:02:04.689+0000] {processor.py:161} INFO - Started process (PID=5152) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:04.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:02:04.696+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:04.696+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:05.396+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:05.482+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:05.481+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:02:05.512+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:05.512+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:02:05.586+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.912 seconds
+[2026-05-08T07:02:35.929+0000] {processor.py:161} INFO - Started process (PID=5322) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:35.937+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:02:35.953+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:35.951+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:37.341+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:02:38.002+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:38.001+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:02:38.082+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:02:38.082+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:02:38.268+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 2.361 seconds
+[2026-05-08T07:03:08.962+0000] {processor.py:161} INFO - Started process (PID=5462) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:08.971+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:03:08.977+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:08.977+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:10.100+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:10.207+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:10.206+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:03:10.249+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:10.248+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:03:10.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.359 seconds
+[2026-05-08T07:03:40.854+0000] {processor.py:161} INFO - Started process (PID=5586) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:40.856+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:03:40.861+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:40.860+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:42.119+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:03:42.378+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:42.378+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:03:42.405+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:03:42.405+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:03:42.476+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.638 seconds
+[2026-05-08T07:04:13.487+0000] {processor.py:161} INFO - Started process (PID=5731) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:13.490+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:04:13.495+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:13.494+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:14.665+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:14.864+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:14.863+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:04:14.914+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:14.914+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:04:15.036+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.558 seconds
+[2026-05-08T07:04:45.676+0000] {processor.py:161} INFO - Started process (PID=5844) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:45.679+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:04:45.683+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:45.683+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:46.429+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:04:46.624+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:46.623+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:04:46.668+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:04:46.668+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:04:46.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.093 seconds
+[2026-05-08T07:05:17.615+0000] {processor.py:161} INFO - Started process (PID=6005) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:17.618+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:05:17.623+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:17.622+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:18.544+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:18.918+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:18.918+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:05:18.960+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:18.959+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:05:19.080+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.473 seconds
+[2026-05-08T07:05:49.992+0000] {processor.py:161} INFO - Started process (PID=6131) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:49.994+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:05:50.000+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:49.999+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:50.648+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:05:50.755+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:50.755+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:05:50.781+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:05:50.781+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:05:50.852+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.877 seconds
+[2026-05-08T07:06:21.541+0000] {processor.py:161} INFO - Started process (PID=6297) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:21.543+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:06:21.547+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:21.546+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:22.172+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:22.284+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:22.284+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:06:22.323+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:22.322+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:06:22.383+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.851 seconds
+[2026-05-08T07:06:53.355+0000] {processor.py:161} INFO - Started process (PID=6452) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:53.358+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:06:53.361+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:53.360+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:54.143+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:06:54.549+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:54.548+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:06:54.602+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:06:54.602+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:06:54.676+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.332 seconds
+[2026-05-08T07:07:25.145+0000] {processor.py:161} INFO - Started process (PID=6607) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:25.147+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:07:25.150+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:25.149+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:25.803+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:25.914+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:25.913+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:07:25.941+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:25.941+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:07:26.007+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.871 seconds
+[2026-05-08T07:07:57.031+0000] {processor.py:161} INFO - Started process (PID=6756) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:57.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:07:57.045+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:57.044+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:57.827+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:07:57.876+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:57.875+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:07:57.896+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:07:57.895+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:07:57.949+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.939 seconds
+[2026-05-08T07:08:28.487+0000] {processor.py:161} INFO - Started process (PID=6920) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:08:28.488+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:08:28.491+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:28.491+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:08:29.126+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:08:29.342+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:29.341+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:08:29.367+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:29.367+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:08:29.459+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.980 seconds
+[2026-05-08T07:08:59.802+0000] {processor.py:161} INFO - Started process (PID=7045) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:08:59.808+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:08:59.812+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:08:59.811+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:09:00.538+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:09:00.654+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:00.654+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:09:00.680+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:00.680+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:09:00.774+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.980 seconds
+[2026-05-08T07:09:30.986+0000] {processor.py:161} INFO - Started process (PID=7182) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:09:30.987+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:09:30.990+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:30.990+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:09:31.623+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:09:31.729+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:31.728+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:09:31.769+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:09:31.768+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:09:31.820+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.846 seconds
+[2026-05-08T07:10:02.421+0000] {processor.py:161} INFO - Started process (PID=7321) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:02.426+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:10:02.432+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:02.431+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:03.210+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:03.464+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:03.463+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:10:03.490+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:03.490+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:10:03.552+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.156 seconds
+[2026-05-08T07:10:33.789+0000] {processor.py:161} INFO - Started process (PID=7471) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:33.791+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:10:33.796+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:33.796+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:34.380+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:10:34.454+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:34.453+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:10:34.492+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:10:34.491+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:10:34.568+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 0.789 seconds
+[2026-05-08T07:11:05.532+0000] {processor.py:161} INFO - Started process (PID=7658) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:05.534+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:11:05.538+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:05.538+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:06.219+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:06.534+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:06.532+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:11:06.589+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:06.589+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:11:06.709+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.188 seconds
+[2026-05-08T07:11:37.216+0000] {processor.py:161} INFO - Started process (PID=7797) to work on /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:37.217+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dags/homework.py for tasks to queue
+[2026-05-08T07:11:37.220+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:37.220+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:37.918+0000] {processor.py:840} INFO - DAG(s) 'final_super_sales_pipeline_v3' retrieved from /opt/airflow/dags/dags/homework.py
+[2026-05-08T07:11:38.213+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:38.213+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-05-08T07:11:38.234+0000] {logging_mixin.py:188} INFO - [2026-05-08T07:11:38.233+0000] {dag.py:3954} INFO - Setting next_dagrun for final_super_sales_pipeline_v3 to None, run_after=None
+[2026-05-08T07:11:38.293+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dags/homework.py took 1.084 seconds

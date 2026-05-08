@@ -1,0 +1,238 @@
+services:
+
+  # =====================================================
+  # PostgreSQL (General)
+  # =====================================================
+  postgres:
+    image: postgres:16
+    container_name: lab_postgres
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: labdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password123
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # pgAdmin
+  # =====================================================
+  pgadmin:
+    image: dpage/pgadmin4:8
+    container_name: lab_pgadmin
+
+    restart: unless-stopped
+
+    environment:
+      PGADMIN_DEFAULT_EMAIL: test@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+
+    ports:
+      - "5050:80"
+
+    depends_on:
+      - postgres
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # Apache NiFi
+  # =====================================================
+  nifi:
+    image: apache/nifi:latest
+    container_name: nifi
+
+    restart: unless-stopped
+
+    dns:
+      - 8.8.8.8
+
+    ports:
+      - "8443:8443"
+
+    environment:
+      NIFI_WEB_HTTPS_PORT: 8443
+      NIFI_SENSITIVE_PROPS_KEY: admin_password
+      SINGLE_USER_CREDENTIALS_USERNAME: admin
+      SINGLE_USER_CREDENTIALS_PASSWORD: admin_password
+
+    volumes:
+      - ./data:/opt/nifi/nifi-data
+      - ./jdbc:/opt/nifi/nifi-current/lib/jdbc
+
+    depends_on:
+      - postgres
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # PostgreSQL for Airflow
+  # =====================================================
+  db:
+    image: postgres:16
+    container_name: postgres_container
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: db_user
+      POSTGRES_PASSWORD: db_password
+      POSTGRES_DB: airflow_db
+      TZ: Asia/Bangkok
+
+    ports:
+      - "5001:5432"
+
+    volumes:
+      - ./postgres/data:/var/lib/postgresql/data
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # Airflow Init
+  # =====================================================
+  airflow-init:
+    image: apache/airflow:2.9.1
+    container_name: airflow_init
+
+    depends_on:
+      - db
+
+    environment:
+
+      _PIP_ADDITIONAL_REQUIREMENTS: pandas
+
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://db_user:db_password@db:5432/airflow_db
+
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+
+    user: "50000:0"
+
+    command: >
+      bash -c "
+      airflow db init &&
+      airflow users create
+      --username airflow
+      --password airflow
+      --firstname admin
+      --lastname user
+      --role Admin
+      --email admin@example.com
+      "
+
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # Airflow Webserver
+  # =====================================================
+  airflow-webserver:
+    image: apache/airflow:2.9.1
+    container_name: airflow_webserver
+
+    restart: unless-stopped
+
+    depends_on:
+      - db
+
+    environment:
+
+      _PIP_ADDITIONAL_REQUIREMENTS: pandas
+
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://db_user:db_password@db:5432/airflow_db
+
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+
+    user: "50000:0"
+
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+
+    ports:
+      - "8080:8080"
+
+    command: airflow webserver
+
+    networks:
+      - my-networks
+
+
+  # =====================================================
+  # Airflow Scheduler
+  # =====================================================
+  airflow-scheduler:
+    image: apache/airflow:2.9.1
+    container_name: airflow_scheduler
+
+    restart: unless-stopped
+
+    depends_on:
+      - airflow-webserver
+
+    environment:
+
+      _PIP_ADDITIONAL_REQUIREMENTS: pandas
+
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://db_user:db_password@db:5432/airflow_db
+
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+
+    user: "50000:0"
+
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+
+    command: airflow scheduler
+
+    networks:
+      - my-networks
+
+
+# =====================================================
+# Networks
+# =====================================================
+networks:
+  my-networks:
+    driver: bridge
+
+
+# =====================================================
+# Volumes
+# =====================================================
+volumes:
+  pgdata:

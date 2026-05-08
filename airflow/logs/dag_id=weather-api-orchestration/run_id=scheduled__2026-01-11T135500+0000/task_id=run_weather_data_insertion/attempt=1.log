@@ -1,0 +1,10 @@
+[2026-05-08T07:11:45.041+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-05-08T07:11:45.227+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-11T13:55:00+00:00 [queued]>
+[2026-05-08T07:11:45.242+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-11T13:55:00+00:00 [queued]>
+[2026-05-08T07:11:45.243+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-05-08T07:11:45.291+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): run_weather_data_insertion> on 2026-01-11 13:55:00+00:00
+[2026-05-08T07:11:45.303+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'weather-api-orchestration', 'run_weather_data_insertion', 'scheduled__2026-01-11T13:55:00+00:00', '--job-id', '3068', '--raw', '--subdir', 'DAGS_FOLDER/dags/my_1st_dag.py', '--cfg-path', '/tmp/tmp7cx4h5on']
+[2026-05-08T07:11:45.306+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=7819) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-08T07:11:45.307+0000] {standard_task_runner.py:91} INFO - Job 3068: Subtask run_weather_data_insertion
+[2026-05-08T07:11:45.307+0000] {standard_task_runner.py:63} INFO - Started process 7828 to run task
+[2026-05-08T07:11:45.780+0000] {task_command.py:426} INFO - Running <TaskInstance: weather-api-orchestration.run_weather_data_insertion scheduled__2026-01-11T13:55:00+00:00 [running]> on host ccbad777ad93
