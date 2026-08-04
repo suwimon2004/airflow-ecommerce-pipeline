@@ -13,7 +13,7 @@ def extract_raw_data():
     if not os.path.exists(INPUT_PATH):
         raise FileNotFoundError(f"หาไฟล์ข้อมูลไม่เจอที่: {INPUT_PATH}")
     df = pd.read_csv(INPUT_PATH)
-    print(f"📥 อ่านข้อมูล Raw Data สำเร็จ: ทั้งหมด {len(df):,} รายการ")
+    print(f" อ่านข้อมูล Raw Data สำเร็จ: ทั้งหมด {len(df):,} รายการ")
 
 def clean_sales_data():
     df = pd.read_csv(INPUT_PATH)
@@ -29,8 +29,8 @@ def clean_sales_data():
     df = df[(df['Sales'] >= 0) & (df['Quantity'] > 0)]
     
     df.to_csv(CLEANED_OUTPUT_PATH, index=False)
-    print(f"✅ คลีนข้อมูลสำเร็จ! คงเหลือข้อมูลสมบูรณ์ {len(df):,} รายการ")
-    print(f"📁 บันทึกไฟล์ที่คลีนแล้วไว้ที่: {CLEANED_OUTPUT_PATH}")
+    print(f" คลีนข้อมูลสำเร็จ! คงเหลือข้อมูลสมบูรณ์ {len(df):,} รายการ")
+    print(f" บันทึกไฟล์ที่คลีนแล้วไว้ที่: {CLEANED_OUTPUT_PATH}")
 
 def transform_and_summarize():
     df = pd.read_csv(CLEANED_OUTPUT_PATH)
@@ -39,7 +39,7 @@ def transform_and_summarize():
     total_profit = df['Profit'].sum()
     sales_by_category = df.groupby('Category')['Sales'].sum().to_dict()
     
-    print(f"📊 สรุปหลังคลีน -> ยอดขายรวม: {total_sales:,.2f} | กำไรรวม: {total_profit:,.2f}")
+    print(f" สรุปหลังคลีน -> ยอดขายรวม: {total_sales:,.2f} | กำไรรวม: {total_profit:,.2f}")
     return total_sales, total_profit
 
 def export_final_report():
@@ -49,18 +49,18 @@ def export_final_report():
     
     report_content = f"""
     ===========================================
-    📊 รายงานผลการคลีนและประมวลผลข้อมูล (Airflow Only)
+    รายงานผลการคลีนและประมวลผลข้อมูล (Airflow Only)
     ===========================================
     วันที่ประมวลผล: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}
     จำนวนรายการข้อมูลหลังคลีน: {len(df):,} รายการ
     -------------------------------------------
-    💰 ยอดขายรวมสุทธิ (Total Sales): {total_sales:,.2f} บาท
-    📈 กำไรรวมสุทธิ (Total Profit): {total_profit:,.2f} บาท
+    ยอดขายรวมสุทธิ (Total Sales): {total_sales:,.2f} บาท
+    กำไรรวมสุทธิ (Total Profit): {total_profit:,.2f} บาท
     ===========================================
     """
     with open(SUMMARY_REPORT_PATH, 'w', encoding='utf-8') as f:
         f.write(report_content)
-    print("📝 ออกรายงานสรุปผลเรียบร้อยแล้ว!")
+    print(" ออกรายงานสรุปผลเรียบร้อยแล้ว!")
 
 default_args = {
     'owner': 'student_nu',
