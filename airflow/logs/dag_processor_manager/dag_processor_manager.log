@@ -680,3 +680,931 @@ File Path                                    PID    Runtime      # DAGs    # Err
 /opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.49s           2026-05-08T07:10:45
 /opt/airflow/dags/environmental_data_dag.py                           1           0  0.44s           2026-05-08T07:10:46
 ================================================================================
+[2026-08-04T04:59:46.265+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2026-08-04T04:59:46.267+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2026-08-04T04:59:46.269+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-08-04T04:59:46.270+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T04:59:46.894+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T04:59:47.305+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                      PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/environmental_data_dag.py    185  0.12s             0           0
+/opt/airflow/dags/homework.py                  188  0.04s             0           0
+/opt/airflow/dags/dags/homework.py                                    0           0
+/opt/airflow/dags/dags/my_1st_dag.py                                  0           0
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           0
+================================================================================
+[2026-08-04T04:59:50.504+0000] {manager.py:1016} ERROR - Processor for /opt/airflow/dags/dags/homework.py exited with return code 1.
+[2026-08-04T05:00:17.522+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  2.76s           2026-08-04T04:59:50
+/opt/airflow/dags/dags/homework.py                                    0          -1  2.47s           2026-08-04T04:59:50
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.79s           2026-08-04T04:59:47
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.49s           2026-08-04T04:59:50
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.21s           2026-08-04T04:59:50
+================================================================================
+[2026-08-04T05:00:48.450+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  0.96s           2026-08-04T05:00:21
+/opt/airflow/dags/homework.py                                         1           0  0.75s           2026-08-04T05:00:21
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.31s           2026-08-04T05:00:18
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.20s           2026-08-04T05:00:21
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.14s           2026-08-04T05:00:21
+================================================================================
+[2026-08-04T05:01:18.712+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.47s           2026-08-04T05:00:53
+/opt/airflow/dags/dags/homework.py                                    1           0  1.06s           2026-08-04T05:00:53
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.39s           2026-08-04T05:00:49
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.21s           2026-08-04T05:00:53
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.12s           2026-08-04T05:00:53
+================================================================================
+[2026-08-04T05:01:49.311+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.09s           2026-08-04T05:01:24
+/opt/airflow/dags/homework.py                                         1           0  0.84s           2026-08-04T05:01:24
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.27s           2026-08-04T05:01:21
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.23s           2026-08-04T05:01:24
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.15s           2026-08-04T05:01:24
+================================================================================
+[2026-08-04T05:02:19.844+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  0.83s           2026-08-04T05:01:55
+/opt/airflow/dags/dags/homework.py                                    1           0  0.78s           2026-08-04T05:01:55
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.31s           2026-08-04T05:01:51
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.22s           2026-08-04T05:01:54
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.12s           2026-08-04T05:01:55
+================================================================================
+[2026-08-04T05:02:49.846+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  0.82s           2026-08-04T05:02:26
+/opt/airflow/dags/homework.py                                         1           0  0.49s           2026-08-04T05:02:26
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.41s           2026-08-04T05:02:22
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.26s           2026-08-04T05:02:25
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.12s           2026-08-04T05:02:26
+================================================================================
+[2026-08-04T05:03:20.240+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.04s           2026-08-04T05:02:57
+/opt/airflow/dags/dags/homework.py                                    1           0  0.86s           2026-08-04T05:02:57
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.38s           2026-08-04T05:02:53
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.24s           2026-08-04T05:02:56
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.13s           2026-08-04T05:02:56
+================================================================================
+[2026-08-04T05:03:50.436+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.02s           2026-08-04T05:03:28
+/opt/airflow/dags/homework.py                                         1           0  0.82s           2026-08-04T05:03:28
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.30s           2026-08-04T05:03:24
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.29s           2026-08-04T05:03:26
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.18s           2026-08-04T05:03:27
+================================================================================
+[2026-08-04T05:04:20.962+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.24s           2026-08-04T05:04:00
+/opt/airflow/dags/dags/homework.py                                    1           0  0.89s           2026-08-04T05:03:59
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.32s           2026-08-04T05:03:55
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.32s           2026-08-04T05:03:57
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.21s           2026-08-04T05:03:57
+================================================================================
+[2026-08-04T05:04:46.279+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:04:47.155+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:04:51.548+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.29s           2026-08-04T05:04:31
+/opt/airflow/dags/homework.py                                         1           0  0.75s           2026-08-04T05:04:31
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.39s           2026-08-04T05:04:25
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.32s           2026-08-04T05:04:28
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.23s           2026-08-04T05:04:28
+================================================================================
+[2026-08-04T05:05:22.373+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.05s           2026-08-04T05:05:03
+/opt/airflow/dags/dags/homework.py                                    1           0  0.95s           2026-08-04T05:05:02
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.72s           2026-08-04T05:04:56
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.27s           2026-08-04T05:04:58
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.20s           2026-08-04T05:04:58
+================================================================================
+[2026-08-04T05:05:53.110+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.28s           2026-08-04T05:05:34
+/opt/airflow/dags/homework.py                                         1           0  1.23s           2026-08-04T05:05:34
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.39s           2026-08-04T05:05:27
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.27s           2026-08-04T05:05:29
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.18s           2026-08-04T05:05:29
+================================================================================
+[2026-08-04T05:06:23.834+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  0.94s           2026-08-04T05:06:05
+/opt/airflow/dags/dags/homework.py                                    1           0  0.75s           2026-08-04T05:06:05
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.41s           2026-08-04T05:05:58
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.26s           2026-08-04T05:05:59
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.17s           2026-08-04T05:05:59
+================================================================================
+[2026-08-04T05:06:53.976+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.05s           2026-08-04T05:06:36
+/opt/airflow/dags/homework.py                                         1           0  0.88s           2026-08-04T05:06:37
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.37s           2026-08-04T05:06:29
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.28s           2026-08-04T05:06:30
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.19s           2026-08-04T05:06:30
+================================================================================
+[2026-08-04T05:07:24.013+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.20s           2026-08-04T05:07:08
+/opt/airflow/dags/dags/homework.py                                    1           0  1.12s           2026-08-04T05:07:08
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.38s           2026-08-04T05:07:00
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.23s           2026-08-04T05:07:01
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.15s           2026-08-04T05:07:01
+================================================================================
+[2026-08-04T05:07:54.108+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.03s           2026-08-04T05:07:39
+/opt/airflow/dags/homework.py                                         1           0  0.96s           2026-08-04T05:07:39
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.35s           2026-08-04T05:07:31
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.24s           2026-08-04T05:07:31
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.15s           2026-08-04T05:07:31
+================================================================================
+[2026-08-04T05:08:25.013+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  0.79s           2026-08-04T05:08:10
+/opt/airflow/dags/dags/homework.py                                    1           0  0.74s           2026-08-04T05:08:10
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.27s           2026-08-04T05:08:02
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.26s           2026-08-04T05:08:02
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.13s           2026-08-04T05:08:02
+================================================================================
+[2026-08-04T05:08:55.187+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.01s           2026-08-04T05:08:41
+/opt/airflow/dags/homework.py                                         1           0  0.93s           2026-08-04T05:08:41
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.44s           2026-08-04T05:08:33
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.40s           2026-08-04T05:08:33
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.37s           2026-08-04T05:08:34
+================================================================================
+[2026-08-04T05:09:25.502+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.08s           2026-08-04T05:09:13
+/opt/airflow/dags/dags/homework.py                                    1           0  0.99s           2026-08-04T05:09:13
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.63s           2026-08-04T05:09:05
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.53s           2026-08-04T05:09:04
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.39s           2026-08-04T05:09:05
+================================================================================
+[2026-08-04T05:09:46.707+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:09:47.447+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:09:55.716+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.23s           2026-08-04T05:09:44
+/opt/airflow/dags/homework.py                                         1           0  1.14s           2026-08-04T05:09:44
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.64s           2026-08-04T05:09:36
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.64s           2026-08-04T05:09:36
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.47s           2026-08-04T05:09:37
+================================================================================
+[2026-08-04T05:10:26.583+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.23s           2026-08-04T05:10:16
+/opt/airflow/dags/dags/homework.py                                    1           0  1.09s           2026-08-04T05:10:16
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.65s           2026-08-04T05:10:07
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.63s           2026-08-04T05:10:07
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.47s           2026-08-04T05:10:08
+================================================================================
+[2026-08-04T05:10:57.145+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.46s           2026-08-04T05:10:48
+/opt/airflow/dags/homework.py                                         1           0  1.23s           2026-08-04T05:10:47
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.43s           2026-08-04T05:10:38
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.36s           2026-08-04T05:10:38
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.36s           2026-08-04T05:10:38
+================================================================================
+[2026-08-04T05:11:27.400+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.31s           2026-08-04T05:11:19
+/opt/airflow/dags/dags/homework.py                                    1           0  1.30s           2026-08-04T05:11:20
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.48s           2026-08-04T05:11:08
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.42s           2026-08-04T05:11:09
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.32s           2026-08-04T05:11:09
+================================================================================
+[2026-08-04T05:11:57.457+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  0.96s           2026-08-04T05:11:51
+/opt/airflow/dags/homework.py                                         1           0  0.87s           2026-08-04T05:11:51
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.41s           2026-08-04T05:11:39
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.22s           2026-08-04T05:11:39
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.16s           2026-08-04T05:11:40
+================================================================================
+[2026-08-04T05:12:27.465+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.30s           2026-08-04T05:12:23
+/opt/airflow/dags/dags/homework.py                                    1           0  1.15s           2026-08-04T05:12:23
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.42s           2026-08-04T05:12:10
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.39s           2026-08-04T05:12:10
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.31s           2026-08-04T05:12:10
+================================================================================
+[2026-08-04T05:12:57.833+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                    1           0  1.27s           2026-08-04T05:12:54
+/opt/airflow/dags/homework.py                                         1           0  1.16s           2026-08-04T05:12:54
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.31s           2026-08-04T05:12:41
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.31s           2026-08-04T05:12:41
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.23s           2026-08-04T05:12:41
+================================================================================
+[2026-08-04T05:13:28.311+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                    PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                                         1           0  1.99s           2026-08-04T05:13:27
+/opt/airflow/dags/dags/homework.py                                    1           0  1.72s           2026-08-04T05:13:27
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.48s           2026-08-04T05:13:11
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.39s           2026-08-04T05:13:11
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.26s           2026-08-04T05:13:12
+================================================================================
+[2026-08-04T05:13:58.374+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                      PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/homework.py                 2069  0.43s             1           0  1.99s           2026-08-04T05:13:27
+/opt/airflow/dags/dags/homework.py            2065  1.03s             1           0  1.72s           2026-08-04T05:13:27
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.60s           2026-08-04T05:13:42
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.56s           2026-08-04T05:13:42
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.27s           2026-08-04T05:13:42
+================================================================================
+[2026-08-04T05:14:23.566+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/homework.py
+[2026-08-04T05:14:28.941+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                      PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py            2210  0.01s             1           0  1.26s           2026-08-04T05:13:58
+/opt/airflow/dags/dags/my_1st_dag.py                                  1           0  0.16s           2026-08-04T05:14:13
+/opt/airflow/dags/environmental_data_dag.py                           1           0  0.16s           2026-08-04T05:14:13
+/opt/airflow/dags/dags/my_ml_dag.py                                   0           1  0.07s           2026-08-04T05:14:13
+================================================================================
+[2026-08-04T05:14:47.364+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:14:48.041+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:14:59.579+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.55s           2026-08-04T05:14:30
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.33s           2026-08-04T05:14:49
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.67s           2026-08-04T05:14:44
+/opt/airflow/dags/environmental_data_dag.py                                 1           0  0.67s           2026-08-04T05:14:44
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.19s           2026-08-04T05:14:44
+================================================================================
+[2026-08-04T05:15:14.885+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/environmental_data_dag.py
+[2026-08-04T05:15:29.926+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.85s           2026-08-04T05:15:21
+/opt/airflow/dags/dags/homework.py                                          1           0  0.92s           2026-08-04T05:15:01
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.69s           2026-08-04T05:15:15
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.57s           2026-08-04T05:15:15
+================================================================================
+[2026-08-04T05:15:59.975+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.15s           2026-08-04T05:15:52
+/opt/airflow/dags/dags/homework.py                                          1           0  0.76s           2026-08-04T05:15:32
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.55s           2026-08-04T05:15:46
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.35s           2026-08-04T05:15:45
+================================================================================
+[2026-08-04T05:16:30.402+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.49s           2026-08-04T05:16:04
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.05s           2026-08-04T05:16:24
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.56s           2026-08-04T05:16:17
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.46s           2026-08-04T05:16:17
+================================================================================
+[2026-08-04T05:17:00.652+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.23s           2026-08-04T05:16:36
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.95s           2026-08-04T05:16:55
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.71s           2026-08-04T05:16:48
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.64s           2026-08-04T05:16:47
+================================================================================
+[2026-08-04T05:17:30.963+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.07s           2026-08-04T05:17:08
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.04s           2026-08-04T05:17:26
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.41s           2026-08-04T05:17:19
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.21s           2026-08-04T05:17:18
+================================================================================
+[2026-08-04T05:18:01.646+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.23s           2026-08-04T05:17:40
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.82s           2026-08-04T05:17:58
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.44s           2026-08-04T05:17:49
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.28s           2026-08-04T05:17:50
+================================================================================
+[2026-08-04T05:18:31.768+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.16s           2026-08-04T05:18:29
+/opt/airflow/dags/dags/homework.py                                          1           0  0.78s           2026-08-04T05:18:10
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.30s           2026-08-04T05:18:20
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.23s           2026-08-04T05:18:21
+================================================================================
+[2026-08-04T05:19:01.946+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.02s           2026-08-04T05:19:00
+/opt/airflow/dags/dags/homework.py                                          1           0  0.83s           2026-08-04T05:18:41
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.32s           2026-08-04T05:18:52
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.30s           2026-08-04T05:18:51
+================================================================================
+[2026-08-04T05:19:32.568+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.97s           2026-08-04T05:19:32
+/opt/airflow/dags/dags/homework.py                                          1           0  0.90s           2026-08-04T05:19:13
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.31s           2026-08-04T05:19:23
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.21s           2026-08-04T05:19:22
+================================================================================
+[2026-08-04T05:19:47.508+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:19:47.654+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:20:03.037+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  2.14s           2026-08-04T05:19:45
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.78s           2026-08-04T05:20:01
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.37s           2026-08-04T05:19:54
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.27s           2026-08-04T05:19:58
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.18s           2026-08-04T05:19:53
+================================================================================
+[2026-08-04T05:20:33.271+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  0.80s           2026-08-04T05:20:17
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.63s           2026-08-04T05:20:32
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.28s           2026-08-04T05:20:28
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.19s           2026-08-04T05:20:24
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.16s           2026-08-04T05:20:23
+================================================================================
+[2026-08-04T05:21:03.441+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.12s           2026-08-04T05:20:48
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py   3623  1.03s             1           0  0.63s           2026-08-04T05:20:32
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.41s           2026-08-04T05:20:59
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.26s           2026-08-04T05:20:54
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.24s           2026-08-04T05:20:53
+================================================================================
+[2026-08-04T05:21:34.215+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py   3650  0.01s             1           0  1.34s           2026-08-04T05:21:03
+/opt/airflow/dags/dags/homework.py                                          1           0  0.90s           2026-08-04T05:21:19
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.57s           2026-08-04T05:21:25
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.41s           2026-08-04T05:21:30
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.37s           2026-08-04T05:21:24
+================================================================================
+[2026-08-04T05:22:04.476+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.41s           2026-08-04T05:21:56
+/opt/airflow/dags/dags/homework.py                                          1           0  1.00s           2026-08-04T05:21:51
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.41s           2026-08-04T05:21:56
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.33s           2026-08-04T05:21:55
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.22s           2026-08-04T05:22:00
+================================================================================
+[2026-08-04T05:22:34.635+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.03s           2026-08-04T05:22:27
+/opt/airflow/dags/dags/homework.py                                          1           0  0.99s           2026-08-04T05:22:23
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.39s           2026-08-04T05:22:17
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.29s           2026-08-04T05:22:26
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.18s           2026-08-04T05:22:25
+================================================================================
+[2026-08-04T05:23:05.222+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.03s           2026-08-04T05:22:54
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.89s           2026-08-04T05:22:59
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.43s           2026-08-04T05:22:56
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.42s           2026-08-04T05:22:47
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.35s           2026-08-04T05:22:57
+================================================================================
+[2026-08-04T05:23:36.062+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.20s           2026-08-04T05:23:31
+/opt/airflow/dags/dags/homework.py                                          1           0  0.92s           2026-08-04T05:23:25
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.47s           2026-08-04T05:23:18
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.31s           2026-08-04T05:23:27
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.20s           2026-08-04T05:23:26
+================================================================================
+[2026-08-04T05:24:06.419+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.04s           2026-08-04T05:24:02
+/opt/airflow/dags/dags/homework.py                                          1           0  0.98s           2026-08-04T05:23:57
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.42s           2026-08-04T05:23:58
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.36s           2026-08-04T05:23:48
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.18s           2026-08-04T05:23:57
+================================================================================
+[2026-08-04T05:24:36.510+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.46s           2026-08-04T05:24:29
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.22s           2026-08-04T05:24:33
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.45s           2026-08-04T05:24:29
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.41s           2026-08-04T05:24:27
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.39s           2026-08-04T05:24:20
+================================================================================
+[2026-08-04T05:24:47.713+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:24:48.077+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:25:06.780+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.25s           2026-08-04T05:25:04
+/opt/airflow/dags/dags/homework.py                                          1           0  1.02s           2026-08-04T05:25:00
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.42s           2026-08-04T05:24:50
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.27s           2026-08-04T05:24:58
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.26s           2026-08-04T05:24:59
+================================================================================
+[2026-08-04T05:25:37.181+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.08s           2026-08-04T05:25:32
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.94s           2026-08-04T05:25:36
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.45s           2026-08-04T05:25:21
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.43s           2026-08-04T05:25:30
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.19s           2026-08-04T05:25:28
+================================================================================
+[2026-08-04T05:26:07.354+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py   3949  1.03s             1           0  0.94s           2026-08-04T05:25:36
+/opt/airflow/dags/dags/homework.py                                          1           0  0.91s           2026-08-04T05:26:03
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.45s           2026-08-04T05:26:01
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.41s           2026-08-04T05:26:00
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.33s           2026-08-04T05:25:52
+================================================================================
+[2026-08-04T05:26:37.396+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.18s           2026-08-04T05:26:07
+/opt/airflow/dags/dags/homework.py                                          1           0  0.93s           2026-08-04T05:26:34
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.81s           2026-08-04T05:26:31
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.55s           2026-08-04T05:26:32
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.35s           2026-08-04T05:26:24
+================================================================================
+[2026-08-04T05:27:07.665+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.00s           2026-08-04T05:26:39
+/opt/airflow/dags/dags/homework.py                                          1           0  0.80s           2026-08-04T05:27:05
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.40s           2026-08-04T05:26:54
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.35s           2026-08-04T05:27:03
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.21s           2026-08-04T05:27:01
+================================================================================
+[2026-08-04T05:27:37.792+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.30s           2026-08-04T05:27:37
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.11s           2026-08-04T05:27:10
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.39s           2026-08-04T05:27:34
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.32s           2026-08-04T05:27:32
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.31s           2026-08-04T05:27:25
+================================================================================
+[2026-08-04T05:28:08.416+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                  4051  1.03s             1           0  1.30s           2026-08-04T05:27:37
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.98s           2026-08-04T05:27:41
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.43s           2026-08-04T05:28:05
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.34s           2026-08-04T05:27:55
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.33s           2026-08-04T05:28:03
+================================================================================
+[2026-08-04T05:28:39.004+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                  4078  0.01s             1           0  1.10s           2026-08-04T05:28:08
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.09s           2026-08-04T05:28:13
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.40s           2026-08-04T05:28:26
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.36s           2026-08-04T05:28:35
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.31s           2026-08-04T05:28:33
+================================================================================
+[2026-08-04T05:29:09.310+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.44s           2026-08-04T05:28:40
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.16s           2026-08-04T05:28:45
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.32s           2026-08-04T05:28:56
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.31s           2026-08-04T05:29:06
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.22s           2026-08-04T05:29:04
+================================================================================
+[2026-08-04T05:29:39.372+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.18s           2026-08-04T05:29:11
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.04s           2026-08-04T05:29:16
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.71s           2026-08-04T05:29:37
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.44s           2026-08-04T05:29:34
+/opt/airflow/dags/dag_nifi_trigger_ingestion.py                             1           0  0.37s           2026-08-04T05:29:27
+================================================================================
+[2026-08-04T05:29:48.188+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:29:48.726+0000] {manager.py:740} INFO - There are 5 files in /opt/airflow/dags
+[2026-08-04T05:29:52.857+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/dag_nifi_trigger_ingestion.py
+[2026-08-04T05:30:10.045+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.38s           2026-08-04T05:29:43
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.84s           2026-08-04T05:30:04
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.44s           2026-08-04T05:30:08
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.13s           2026-08-04T05:30:04
+================================================================================
+[2026-08-04T05:30:40.890+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.93s           2026-08-04T05:30:36
+/opt/airflow/dags/dags/homework.py                                          1           0  0.82s           2026-08-04T05:30:14
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.36s           2026-08-04T05:30:38
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.16s           2026-08-04T05:30:35
+================================================================================
+[2026-08-04T05:31:11.665+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.99s           2026-08-04T05:31:07
+/opt/airflow/dags/dags/homework.py                                          1           0  0.88s           2026-08-04T05:30:45
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.30s           2026-08-04T05:31:09
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.24s           2026-08-04T05:31:06
+================================================================================
+[2026-08-04T05:31:42.243+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.94s           2026-08-04T05:31:38
+/opt/airflow/dags/dags/homework.py                                          1           0  0.57s           2026-08-04T05:31:16
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.40s           2026-08-04T05:31:40
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.25s           2026-08-04T05:31:37
+================================================================================
+[2026-08-04T05:32:12.483+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.12s           2026-08-04T05:31:47
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.07s           2026-08-04T05:32:10
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.39s           2026-08-04T05:32:11
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.26s           2026-08-04T05:32:07
+================================================================================
+[2026-08-04T05:32:43.395+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.01s           2026-08-04T05:32:18
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.93s           2026-08-04T05:32:42
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.35s           2026-08-04T05:32:42
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.26s           2026-08-04T05:32:38
+================================================================================
+[2026-08-04T05:33:13.623+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.12s           2026-08-04T05:32:50
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.04s           2026-08-04T05:33:13
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.36s           2026-08-04T05:33:13
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.19s           2026-08-04T05:33:09
+================================================================================
+[2026-08-04T05:33:43.741+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.06s           2026-08-04T05:33:21
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py   4321  0.29s             1           0  1.04s           2026-08-04T05:33:13
+/opt/airflow/dags/dags/my_1st_dag.py                4325  0.01s             1           0  0.36s           2026-08-04T05:33:13
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.29s           2026-08-04T05:33:39
+================================================================================
+[2026-08-04T05:34:14.031+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  1.24s           2026-08-04T05:33:53
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  1.07s           2026-08-04T05:33:44
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.38s           2026-08-04T05:33:44
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.17s           2026-08-04T05:34:10
+================================================================================
+[2026-08-04T05:34:44.494+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  0.87s           2026-08-04T05:34:24
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.76s           2026-08-04T05:34:16
+/opt/airflow/dags/dags/my_1st_dag.py                                        1           0  0.28s           2026-08-04T05:34:14
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.19s           2026-08-04T05:34:40
+================================================================================
+[2026-08-04T05:34:48.493+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2026-08-04T05:34:48.640+0000] {manager.py:740} INFO - There are 4 files in /opt/airflow/dags
+[2026-08-04T05:35:15.491+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  0.99s           2026-08-04T05:34:55
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.73s           2026-08-04T05:34:47
+/opt/airflow/dags/dags/my_1st_dag.py                4387  0.00s             1           0  0.26s           2026-08-04T05:34:44
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.19s           2026-08-04T05:35:11
+================================================================================
+[2026-08-04T05:35:45.880+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                            PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dags/homework.py                                          1           0  0.82s           2026-08-04T05:35:26
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.77s           2026-08-04T05:35:18
+/opt/airflow/dags/dags/my_1st_dag.py                4409  0.01s             1           0  0.24s           2026-08-04T05:35:15
+/opt/airflow/dags/dags/my_ml_dag.py                                         0           1  0.17s           2026-08-04T05:35:41
+================================================================================
+[2026-08-04T05:36:03.436+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/dags/homework.py
+[2026-08-04T05:36:03.441+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/dags/my_1st_dag.py
+[2026-08-04T05:36:03.444+0000] {manager.py:1128} WARNING - Skipping processing of missing file: /opt/airflow/dags/dags/my_ml_dag.py
+[2026-08-04T05:36:16.040+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.69s           2026-08-04T05:35:49
+================================================================================
+[2026-08-04T05:36:46.827+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.76s           2026-08-04T05:36:20
+================================================================================
+[2026-08-04T05:37:16.954+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.85s           2026-08-04T05:36:51
+================================================================================
+[2026-08-04T05:37:47.013+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.79s           2026-08-04T05:37:22
+================================================================================
+[2026-08-04T05:38:17.051+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.78s           2026-08-04T05:37:53
+================================================================================
+[2026-08-04T05:38:48.042+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           1           0  0.76s           2026-08-04T05:38:24
+================================================================================
+[2026-08-04T05:38:56.565+0000] {manager.py:1016} ERROR - Processor for /opt/airflow/dags/dag_ecommerce_sales_pipeline.py exited with return code 1.
+[2026-08-04T05:39:18.334+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                          PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/dag_ecommerce_sales_pipeline.py                           0          -1  1.46s           2026-08-04T05:38:56
+================================================================================
+[2026-08-04T05:39:32.271+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-08-04T05:39:32.391+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2026-08-04T05:39:32.617+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15

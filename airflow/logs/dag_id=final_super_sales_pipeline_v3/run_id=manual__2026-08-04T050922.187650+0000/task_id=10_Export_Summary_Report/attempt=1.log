@@ -1,0 +1,19 @@
+[2026-08-04T05:09:42.607+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-08-04T05:09:42.648+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: final_super_sales_pipeline_v3.10_Export_Summary_Report manual__2026-08-04T05:09:22.187650+00:00 [queued]>
+[2026-08-04T05:09:42.656+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: final_super_sales_pipeline_v3.10_Export_Summary_Report manual__2026-08-04T05:09:22.187650+00:00 [queued]>
+[2026-08-04T05:09:42.658+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-08-04T05:09:42.671+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): 10_Export_Summary_Report> on 2026-08-04 05:09:22.187650+00:00
+[2026-08-04T05:09:42.680+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=802) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-08-04T05:09:42.681+0000] {standard_task_runner.py:63} INFO - Started process 804 to run task
+[2026-08-04T05:09:42.680+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'final_super_sales_pipeline_v3', '10_Export_Summary_Report', 'manual__2026-08-04T05:09:22.187650+00:00', '--job-id', '43', '--raw', '--subdir', 'DAGS_FOLDER/homework.py', '--cfg-path', '/tmp/tmpqfnu1odn']
+[2026-08-04T05:09:42.681+0000] {standard_task_runner.py:91} INFO - Job 43: Subtask 10_Export_Summary_Report
+[2026-08-04T05:09:42.803+0000] {task_command.py:426} INFO - Running <TaskInstance: final_super_sales_pipeline_v3.10_Export_Summary_Report manual__2026-08-04T05:09:22.187650+00:00 [running]> on host d82fbd4a5b6f
+[2026-08-04T05:09:42.927+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student_nu' AIRFLOW_CTX_DAG_ID='final_super_sales_pipeline_v3' AIRFLOW_CTX_TASK_ID='10_Export_Summary_Report' AIRFLOW_CTX_EXECUTION_DATE='2026-08-04T05:09:22.187650+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-08-04T05:09:22.187650+00:00'
+[2026-08-04T05:09:43.041+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-08-04T05:09:43.074+0000] {logging_mixin.py:188} INFO - ✅ เขียนไฟล์รายงานสำเร็จที่: /opt/airflow/dags/final_report_summary.txt
+[2026-08-04T05:09:43.074+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-08-04T05:09:43.075+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-08-04T05:09:43.110+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=final_super_sales_pipeline_v3, task_id=10_Export_Summary_Report, run_id=manual__2026-08-04T05:09:22.187650+00:00, execution_date=20260804T050922, start_date=20260804T050942, end_date=20260804T050943
+[2026-08-04T05:09:43.176+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-08-04T05:09:43.229+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-08-04T05:09:43.232+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

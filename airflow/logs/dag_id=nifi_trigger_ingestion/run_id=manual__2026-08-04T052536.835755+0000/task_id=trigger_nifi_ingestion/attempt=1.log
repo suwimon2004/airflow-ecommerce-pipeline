@@ -1,0 +1,45 @@
+[2026-08-04T05:25:38.144+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-08-04T05:25:38.209+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: nifi_trigger_ingestion.trigger_nifi_ingestion manual__2026-08-04T05:25:36.835755+00:00 [queued]>
+[2026-08-04T05:25:38.225+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: nifi_trigger_ingestion.trigger_nifi_ingestion manual__2026-08-04T05:25:36.835755+00:00 [queued]>
+[2026-08-04T05:25:38.228+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-08-04T05:25:38.251+0000] {taskinstance.py:2330} INFO - Executing <Task(SimpleHttpOperator): trigger_nifi_ingestion> on 2026-08-04 05:25:36.835755+00:00
+[2026-08-04T05:25:38.261+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=3900) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-08-04T05:25:38.262+0000] {standard_task_runner.py:63} INFO - Started process 3901 to run task
+[2026-08-04T05:25:38.261+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'nifi_trigger_ingestion', 'trigger_nifi_ingestion', 'manual__2026-08-04T05:25:36.835755+00:00', '--job-id', '1185', '--raw', '--subdir', 'DAGS_FOLDER/dag_nifi_trigger_ingestion.py', '--cfg-path', '/tmp/tmpadkrji_a']
+[2026-08-04T05:25:38.264+0000] {standard_task_runner.py:91} INFO - Job 1185: Subtask trigger_nifi_ingestion
+[2026-08-04T05:25:38.495+0000] {task_command.py:426} INFO - Running <TaskInstance: nifi_trigger_ingestion.trigger_nifi_ingestion manual__2026-08-04T05:25:36.835755+00:00 [running]> on host d82fbd4a5b6f
+[2026-08-04T05:25:38.918+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='nifi_trigger_ingestion' AIRFLOW_CTX_TASK_ID='trigger_nifi_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2026-08-04T05:25:36.835755+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-08-04T05:25:36.835755+00:00'
+[2026-08-04T05:25:38.919+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-08-04T05:25:38.942+0000] {http.py:169} INFO - Calling HTTP method
+[2026-08-04T05:25:38.990+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-08-04T05:25:39.058+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/http/operators/http.py", line 166, in execute
+    return self.execute_sync(context=context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/http/operators/http.py", line 170, in execute_sync
+    response = self.hook.run(self.endpoint, self.data, self.headers, self.extra_options)
+               ^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/http/operators/http.py", line 148, in hook
+    conn = BaseHook.get_connection(conn_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/hooks/base.py", line 83, in get_connection
+    conn = Connection.get_connection_from_secrets(conn_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py", line 519, in get_connection_from_secrets
+    raise AirflowNotFoundException(f"The conn_id `{conn_id}` isn't defined")
+airflow.exceptions.AirflowNotFoundException: The conn_id `nifi_api` isn't defined
+[2026-08-04T05:25:39.066+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=nifi_trigger_ingestion, task_id=trigger_nifi_ingestion, run_id=manual__2026-08-04T05:25:36.835755+00:00, execution_date=20260804T052536, start_date=20260804T052538, end_date=20260804T052539
+[2026-08-04T05:25:39.117+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 1185 for task trigger_nifi_ingestion (The conn_id `nifi_api` isn't defined; 3901)
+[2026-08-04T05:25:39.162+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-08-04T05:25:39.256+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-08-04T05:25:39.268+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
