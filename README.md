@@ -1,4 +1,4 @@
-#  E-commerce Sales Data Pipeline (Apache Airflow)
+# E-commerce Sales Data Pipeline (Apache Airflow)
 
 โปรเจกต์ Data Pipeline สำหรับดึง ทำความสะอาด (Data Cleaning) และสรุปผลข้อมูลยอดขาย E-commerce แบบอัตโนมัติด้วย Apache Airflow
 
@@ -14,15 +14,19 @@
 
 ---
 
-## ผลลัพธ์การรัน Pipeline (Pipeline Execution Result)
+## ผลลัพธ์การทำงานของระบบ (Pipeline Results)
 
-![Airflow Execution Result](images/pipeline_success.png)
-
+### 1. หน้าจอการรัน DAG บน Airflow UI
+![Airflow DAG Result](images/pipeline_success.png)
 > **สถานะการทำงาน:** สำเร็จครบถ้วนทุก Task (Success - สีเขียว)
+
+### 2. รายงานสรุปผลลัพธ์ข้อมูลที่ได้ (Output Report)
+![Data Cleaning Output Report](images/report_summary.png)
+> **ผลลัพธ์:** ข้อมูลผ่านการคลีน 5,000 รายการ คำนวณยอดขายรวมสุทธิและกำไรรวมส่งออกเป็นไฟล์รายงานเรียบร้อย
 
 ---
 
-## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
+## เทคโนโลยีที่ใช้ (Tech Stack)
 * **Orchestration:** Apache Airflow
 * **Data Processing:** Python, Pandas
 * **Containerization:** Docker & Docker Compose
